@@ -1,5 +1,5 @@
-# Python-Data-Analytics
-My projects in Data Analytics for the portfolio<br>
+# Data Analysis
+My projects in Data Analysis for the portfolio<br>
 <br>
 <b>PROJECT 1</b><br> 
 Weather Report [view_code](weather-report.py)<br>
