@@ -5,28 +5,8 @@ My projects in Data Analysis for the portfolio<br>
 In this program you can view, edit and add data about weather using GUI (Tkinter). Data are stored in json-file. This program also can create graphics per year<br>
 <img width="871" height="405" alt="Image" src="https://github.com/user-attachments/assets/9493e649-873a-4e4e-8bc2-2999ae3d2bfd" />
 <br>
+
 <b>PROJECT 2</b><br>
-Video Games Sales [view_sql](games.sql)<br>
-<b>---GENERAL---</b><br>
-In this project several queries are done in [table](vgsales.csv), which was downloaded in Kaggles<br>
-This table contains such columns as ID, Rank, Name, Platform, Year, Publisher, Developer, Critic_Score, User_Score and NA_Sales
-<b>---INFORMATION---</b><br>
-<b>First Query:</b><br>
-Select games where publisher is Nintendo and score(Critic or User)>8<br>
-<img width="1455" height="346" alt="Image" src="https://github.com/user-attachments/assets/2967c9ec-bf6a-405f-aae0-d8bf8dea2efa" /><br>
-[Result](Nintendo.csv)<br>
-<b>Second Query:</b><br>
-Display average score by each year<br>
-<img width="494" height="683" alt="Image" src="https://github.com/user-attachments/assets/82217b6b-6208-40d7-9cac-b4b2abe8f6f2" /><br>
-[Result](Scores_by_year.csv)<br>
-<b>Third Query:</b><br>
-Display average score by each publisher<br>
-<img width="536" height="347" alt="Image" src="https://github.com/user-attachments/assets/6c9ea3b1-6fb5-4e20-98f7-40db975eb75f" /><br>
-[Result](Scores_by_publisher.csv)<br>
-<b>---USED---</b><br>
--SQL(SELECT,WHERE,Aggregate functions, GROUP BY, ORDER BY)<br>
-<br>
-<b>PROJECT 3</b><br>
 Nintendo Switch Games [view_code](Nintendo_Switch_Games.py)<br>
 <b>---GENERAL---</b><br>
 This program filters,analyses and displays data from [table](Nintendo_Switch_Games.csv), which was downloaded in Kaggles<br>
@@ -48,6 +28,28 @@ Finally, the program saves updated csv file and two diagrams.<br>
 <b>---USED---</b><br>
 -NumPy<br>
 -Matplotlib<br>
+
+<b>PROJECT 3</b><br>
+Video Games Sales [view_sql](games.sql)<br>
+<b>---GENERAL---</b><br>
+In this project several queries are done in [table](vgsales.csv), which was downloaded in Kaggles<br>
+This table contains such columns as ID, Rank, Name, Platform, Year, Publisher, Developer, Critic_Score, User_Score and NA_Sales
+<b>---INFORMATION---</b><br>
+<b>First Query:</b><br>
+Select games where publisher is Nintendo and score(Critic or User)>8<br>
+<img width="1455" height="346" alt="Image" src="https://github.com/user-attachments/assets/2967c9ec-bf6a-405f-aae0-d8bf8dea2efa" /><br>
+[Result](Nintendo.csv)<br>
+<b>Second Query:</b><br>
+Display average score by each year<br>
+<img width="494" height="683" alt="Image" src="https://github.com/user-attachments/assets/82217b6b-6208-40d7-9cac-b4b2abe8f6f2" /><br>
+[Result](Scores_by_year.csv)<br>
+<b>Third Query:</b><br>
+Display average score by each publisher<br>
+<img width="536" height="347" alt="Image" src="https://github.com/user-attachments/assets/6c9ea3b1-6fb5-4e20-98f7-40db975eb75f" /><br>
+[Result](Scores_by_publisher.csv)<br>
+<b>---USED---</b><br>
+-SQL(SELECT,WHERE,Aggregate functions, GROUP BY, ORDER BY)<br>
+<br>
 -Pandas<br>
 
 
