@@ -6,28 +6,12 @@ In this program you can view, edit and add data about weather using GUI (Tkinter
 <img width="871" height="405" alt="Image" src="https://github.com/user-attachments/assets/9493e649-873a-4e4e-8bc2-2999ae3d2bfd" />
 <br>
 
-<b>PROJECT 2</b><br>
-Nintendo Switch Games [view_code](Nintendo_Switch_Games.py)<br>
-<b>---GENERAL---</b><br>
-This program filters,analyses and displays data from [table](Nintendo_Switch_Games.csv), which was downloaded in Kaggles<br>
+# <b>PROJECT 2 - NINTENDO SWITCH GAMES ANALYSIS</b><br>
+[Details](https://github.com/JackSparrow2910/Nintendo_Switch_Games_Analysis)<br>
+This program filters,analyses and displays data from table, which was downloaded from Kaggles using Python<br>
 This table contains such columns as Position,Name, Publisher, Developer, VGChartz Score, Critic Score, User Score, Total Shipped, Release Date and Last Update<br>
-<b>---INFORMATION---</b><br>
-The program deletes all rows where VGChartz Score AND Critic Score AND User Score are NULL.<br>
-Also the it fills NULL this way:<br>
--if in a row among scores only 1 NULL, then this NULL = average of two remaining scores<br>
--if in a row among scores 2 NULL, then these NULL = remaining value of score, which isn't NULL<br>
-The program adds new column with average score of each game.<br>
-Also it displays statistics values(mean,median,mode,variance,standart deviation)<br>
-<img width="318" height="173" alt="Image" src="https://github.com/user-attachments/assets/d77fd033-26f4-451a-b4db-a3c884b3bfc3" /><br>
-The program creates a histogram, where you can see the best game of each year(X-Asis:Year, Y-Asis:Score).<br>
 <img width="4000" height="4000" alt="Image" src="https://github.com/user-attachments/assets/eeed78e8-86c4-416e-b9c4-b52ba84eeac8" /><br>
-Also it creates a pie diagram, where you can see how many games from Nintendo Developer in Nintendo Switch.<br>
-<img width="640" height="480" alt="Image" src="https://github.com/user-attachments/assets/e1528258-b4f9-4044-892c-a19ba494a2c7" /><br>
-Finally, the program saves updated csv file and two diagrams.<br>
-[Updated_File](update_nintendo_switch.csv)<br>
-<b>---USED---</b><br>
--NumPy<br>
--Matplotlib<br>
+
 
 <b>PROJECT 3</b><br>
 Video Games Sales [view_sql](games.sql)<br>
